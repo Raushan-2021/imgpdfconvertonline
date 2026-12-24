@@ -1,0 +1,24 @@
+.age-display {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  text-align: center;
+}
+
+.age-display div {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 15px 5px;
+}
+
+.age-display strong {
+  display: block;
+  color: var(--primary);
+  font-size: 27px;
+}
+
+.age-display span {
+  color: var(--muted);
+  font-size: 11px;
+}

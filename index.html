@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Toolora - Free online image, PDF, QR and text tools.">
+  <title>ImgPDF Convert Online - Free Tools</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="smallstyle.css">
+
+  <!-- PDF processing library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" defer></script>
+
+  <!-- QR code library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="brand" onclick="showHome();return false;">
+    ImgPDF Convert <span>Online</span><b>.</b>
+  </a>
+
+  <div class="nav-actions">
+    <span class="free-label">✦ Free online tools</span>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="hero-badge">✦ SIMPLE · FAST · FREE</div>
+
+    <h1>Everything you need.<br>
+      <span class="gradient-text">One simple place.</span>
+    </h1>
+
+    <p class="hero-description">
+      Powerful online tools to make your everyday work easier.
+      No signup, no complicated steps.
+    </p>
+
+    <div class="search-box">
+      <span>⌕</span>
+      <input type="search" id="searchInput"
+        placeholder="Search for a tool...">
+    </div>
+  </section>
+
+  <section class="main-container" id="homeView">
+    <div class="section-heading">
+      <div>
+        <h2>Explore tools</h2>
+        <p>Everything you need to get things done.</p>
+      </div>
+      <span class="tool-count">8 FREE TOOLS</span>
+    </div>
+
+    <div class="tool-grid" id="toolGrid">
+
+      <button class="tool-card" data-search="image compressor compress photo">
+        <div class="tool-icon icon-blue">🖼️</div>
+        <h3>Image Compressor</h3>
+        <p>Reduce image file size without losing too much quality.</p>
+        <span class="card-link">Open tool <span>→</span></span>
+      </button>
+
+      <button class="tool-card" data-search="image resizer resize photo dimensions">
+        <div class="tool-icon icon-purple">📐</div>
+        <h3>Image Resizer</h3>
+        <p>Resize images to your desired width and height.</p>
+        <span class="card-link">Open tool <span>→</span></span>
+      </button>
+
+      <button class="tool-card" data-search="pdf merge combine files">
+        <div class="tool-icon icon-red">📄</div>
+        <h3>PDF Merger</h3>
+        <p>Combine multiple PDF documents into one file.</p>
+        <span class="card-link">Open tool <span>→</span></span>
+      </button>
+
+      <button class="tool-card" data-search="pdf split extract pages">
+        <div class="tool-icon icon-orange">✂️</div>
+        <h3>PDF Splitter</h3>
+        <p>Extract the pages you need from a PDF file.</p>
+        <span class="card-link">Open tool <span>→</span></span>
+      </button>
+
+      <button class="tool-card" data-search="word counter text character sentence">
+        <div class="tool-icon icon-green">✍️</div>
+        <h3>Word Counter</h3>
+        <p>Count words, characters, sentences and reading time.</p>
+        <span class="card-link">Open tool <span>→</span></span>
+      </button>
+
+      <button class="tool-card" data-search="qr code generator url text">
+        <div class="tool-icon icon-pink">▦</div>
+        <h3>QR Generator</h3>
+        <p>Create downloadable QR codes from text or links.</p>
+        <span class="card-link">Open tool <span>→</span></span>
+      </button>
+
+      <button class="tool-card" data-search="age calculator birthday date">
+        <div class="tool-icon icon-yellow">🎂</div>
+        <h3>Age Calculator</h3>
+        <p>Calculate your exact age in years, months and days.</p>
+        <span class="card-link">Open tool <span>→</span></span>
+      </button>
+
+      <button class="tool-card" data-search="text case converter uppercase lowercase">
+        <div class="tool-icon icon-cyan">Aa</div>
+        <h3>Text Case Converter</h3>
+        <p>Convert text into uppercase, lowercase and title case.</p>
+        <span class="card-link">Open tool <span>→</span></span>
+      </button>
+
+    </div>
+
+    <p id="emptySearch" class="empty-search" hidden>No tools found. Try another search.</p>
+  </section>
+
+  <!-- IMAGE COMPRESSOR -->
+  <section class="tool-panel" id="compressPanel">
+    <button class="back-btn" onclick="showHome()">← All tools</button>
+    <div class="panel-icon">🖼️</div>
+    <h2>Image Compressor</h2>
+    <p class="panel-description">Reduce your image file size directly in your browser.</p>
+
+    <div class="form-group">
+      <label for="compressFile">Select image</label>
+      <input type="file" id="compressFile" accept="image/jpeg,image/png,image/webp">
+    </div>
+
+    <div id="compressPreview" class="preview-area"></div>
+
+    <div class="form-group">
+      <label>Quality: <span id="compressQualityLabel">75%</span></label>
+      <input type="range" id="compressQuality" min="10" max="100" value="75">
+    </div>
+
+    <div class="form-group">
+      <label>Output format</label>
+      <select id="compressFormat">
+        <option value="image/webp">WebP</option>
+        <option value="image/jpeg">JPG</option>
+        <option value="image/png">PNG (lossless)</option>
+      </select>
+    </div>
+
+    <button class="primary-btn" id="compressButton" onclick="compressImage()">Compress image</button>
+    <div id="compressResult" class="result-box" aria-live="polite"></div>
+  </section>
+
+  <!-- IMAGE RESIZER -->
+  <section class="tool-panel" id="resizePanel">
+    <button class="back-btn" onclick="showHome()">← All tools</button>
+    <div class="panel-icon">📐</div>
+    <h2>Image Resizer</h2>
+    <p class="panel-description">Change the dimensions of your image.</p>
+
+    <div class="form-group">
+      <label for="resizeFile">Select image</label>
+      <input type="file" id="resizeFile" accept="image/jpeg,image/png,image/webp">
+    </div>
+
+    <div id="resizePreview" class="preview-area"></div>
+
+    <div class="input-row">
+      <div class="form-group">
+        <label for="resizeWidth">Width (px)</label>
+        <input type="number" id="resizeWidth" min="1" max="12000" placeholder="Width">
+      </div>
+      <div class="form-group">
+        <label for="resizeHeight">Height (px)</label>
+        <input type="number" id="resizeHeight" min="1" max="12000" placeholder="Height">
+      </div>
+    </div>
+
+    <label class="check-label">
+      <input type="checkbox" id="keepRatio" checked>
+      Maintain aspect ratio
+    </label>
+
+    <div class="form-group">
+      <label>Output format</label>
+      <select id="resizeFormat">
+        <option value="image/jpeg">JPG</option>
+        <option value="image/png">PNG</option>
+        <option value="image/webp">WebP</option>
+      </select>
+    </div>
+
+    <button class="primary-btn" onclick="resizeImage()">Resize image</button>
+    <div id="resizeResult" class="result-box" aria-live="polite"></div>
+  </section>
+
+  <!-- PDF MERGER -->
+  <section class="tool-panel" id="mergePanel">
+    <button class="back-btn" onclick="showHome()">← All tools</button>
+    <div class="panel-icon">📄</div>
+    <h2>PDF Merger</h2>
+    <p class="panel-description">Combine two or more PDF documents into one.</p>
+
+    <div class="form-group">
+      <label for="mergeFiles">Select PDF files</label>
+      <input type="file" id="mergeFiles" accept=".pdf,application/pdf" multiple>
+    </div>
+
+    <p class="help-text">Files will be merged in the order selected.</p>
+    <button class="primary-btn" onclick="mergePDF()">Merge PDFs</button>
+    <div id="mergeResult" class="result-box" aria-live="polite"></div>
+  </section>
+
+  <!-- PDF SPLITTER -->
+  <section class="tool-panel" id="splitPanel">
+    <button class="back-btn" onclick="showHome()">← All tools</button>
+    <div class="panel-icon">✂️</div>
+    <h2>PDF Splitter</h2>
+    <p class="panel-description">Extract a page range from your PDF document.</p>
+
+    <div class="form-group">
+      <label for="splitFile">Select PDF</label>
+      <input type="file" id="splitFile" accept=".pdf,application/pdf">
+    </div>
+
+    <div class="input-row">
+      <div class="form-group">
+        <label for="splitStart">Start page</label>
+        <input type="number" id="splitStart" min="1" value="1">
+      </div>
+      <div class="form-group">
+        <label for="splitEnd">End page</label>
+        <input type="number" id="splitEnd" min="1" value="1">
+      </div>
+    </div>
+
+    <button class="primary-btn" onclick="splitPDF()">Extract pages</button>
+    <div id="splitResult" class="result-box" aria-live="polite"></div>
+  </section>
+
+  <!-- WORD COUNTER -->
+  <section class="tool-panel" id="wordPanel">
+    <button class="back-btn" onclick="showHome()">← All tools</button>
+    <div class="panel-icon">✍️</div>
+    <h2>Word Counter</h2>
+    <p class="panel-description">Instantly analyse your text.</p>
+
+    <div class="form-group">
+      <label for="wordText">Enter your text</label>
+      <textarea id="wordText" placeholder="Start typing or paste your text here..."></textarea>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card"><strong id="wordCount">0</strong><span>Words</span></div>
+      <div class="stat-card"><strong id="charCount">0</strong><span>Characters</span></div>
+      <div class="stat-card"><strong id="sentenceCount">0</strong><span>Sentences</span></div>
+      <div class="stat-card"><strong id="readingTime">0</strong><span>Reading min</span></div>
+    </div>
+
+    <div class="button-row">
+      <button class="secondary-btn" onclick="clearWordText()">Clear</button>
+      <button class="primary-btn" onclick="copyWordText()">Copy text</button>
+    </div>
+  </section>
+
+  <!-- QR GENERATOR -->
+  <section class="tool-panel" id="qrPanel">
+    <button class="back-btn" onclick="showHome()">← All tools</button>
+    <div class="panel-icon">▦</div>
+    <h2>QR Code Generator</h2>
+    <p class="panel-description">Create QR codes from any text or website URL.</p>
+
+    <div class="form-group">
+      <label for="qrText">Enter text or URL</label>
+      <textarea id="qrText" placeholder="https://example.com"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="qrSize">QR code size</label>
+      <select id="qrSize">
+        <option value="180">Small - 180px</option>
+        <option value="256" selected>Medium - 256px</option>
+        <option value="400">Large - 400px</option>
+      </select>
+    </div>
+
+    <button class="primary-btn" onclick="generateQR()">Generate QR code</button>
+    <div id="qrOutput" class="qr-output"></div>
+    <button id="qrDownload" class="secondary-btn" hidden onclick="downloadQR()">Download PNG</button>
+  </section>
+
+  <!-- AGE CALCULATOR -->
+  <section class="tool-panel" id="agePanel">
+    <button class="back-btn" onclick="showHome()">← All tools</button>
+    <div class="panel-icon">🎂</div>
+    <h2>Age Calculator</h2>
+    <p class="panel-description">Find your exact age from your date of birth.</p>
+
+    <div class="form-group">
+      <label for="birthDate">Your date of birth</label>
+      <input type="date" id="birthDate">
+    </div>
+
+    <button class="primary-btn" onclick="calculateAge()">Calculate age</button>
+    <div id="ageResult" class="result-box" aria-live="polite"></div>
+  </section>
+
+  <!-- TEXT CASE CONVERTER -->
+  <section class="tool-panel" id="casePanel">
+    <button class="back-btn" onclick="showHome()">← All tools</button>
+    <div class="panel-icon">Aa</div>
+    <h2>Text Case Converter</h2>
+    <p class="panel-description">Change your text into different formats.</p>
+
+    <div class="form-group">
+      <label for="caseText">Enter your text</label>
+      <textarea id="caseText" placeholder="Type or paste your text..."></textarea>
+    </div>
+
+    <div class="case-buttons">
+      <button class="secondary-btn" onclick="convertCase('upper')">UPPERCASE</button>
+      <button class="secondary-btn" onclick="convertCase('lower')">lowercase</button>
+      <button class="secondary-btn" onclick="convertCase('title')">Title Case</button>
+      <button class="secondary-btn" onclick="convertCase('sentence')">Sentence case</button>
+    </div>
+
+    <div class="form-group output-group">
+      <label for="caseOutput">Converted text</label>
+      <textarea id="caseOutput" readonly placeholder="Your converted text appears here..."></textarea>
+    </div>
+
+    <button class="primary-btn" onclick="copyCaseText()">Copy result</button>
+  </section>
+</main>
+
+
+
+<footer>
+  <a href="https://imgpdfconvertonline.com/" class="brand footer-brand">
+    Imgpdfconvertonline<b>.</b>
+  </a>
+
+  <p>Free online tools to simplify your everyday work.</p>
+
+  <nav class="footer-links">
+    <a href="https://imgpdfconvertonline.com/privacy-policy.html">Privacy Policy</a>
+    <a href="https://imgpdfconvertonline.com/about.html">About Us</a>
+    <a href="https://imgpdfconvertonline.com/contact.html">Contact Us</a>
+    <a href="https://imgpdfconvertonline.com/disclaimer.html">Disclaimer</a>
+  </nav>
+
+  <p class="footer-note">
+    © <span id="year"></span>imgpdfconvertonline.com. All rights reserved.
+  </p>
+</footer>
+
+
+
+</body>
+</html>
