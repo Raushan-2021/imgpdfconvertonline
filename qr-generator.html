@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free QR Code Generator Online - Create QR Codes</title>
+<meta name="description" content="Create free QR codes online for text, URLs, websites and more. Generate, preview and download high-quality QR codes as PNG instantly.">
+<meta name="keywords" content="QR code generator, free QR generator, online QR code maker, create QR code, QR code download">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://imgpdfconvertonline.com/qr-generator.html">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f5f7fb;
+    color:#202938;
+    line-height:1.6;
+}
+
+header{
+    background:#fff;
+    padding:18px 20px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.header-inner{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:23px;
+    font-weight:bold;
+    color:#2563eb;
+    text-decoration:none;
+}
+
+nav a{
+    color:#374151;
+    text-decoration:none;
+    margin-left:18px;
+    font-size:14px;
+}
+
+.container{
+    max-width:1000px;
+    margin:40px auto;
+    padding:0 18px;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:34px;
+    color:#172554;
+    margin-bottom:10px;
+}
+
+.hero p{
+    color:#64748b;
+}
+
+.tool-box{
+    background:#fff;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 5px 25px rgba(0,0,0,.05);
+}
+
+.input-label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+textarea{
+    width:100%;
+    min-height:130px;
+    padding:15px;
+    border:1px solid #d1d5db;
+    border-radius:9px;
+    font-size:15px;
+    font-family:Arial,sans-serif;
+    resize:vertical;
+    outline:none;
+}
+
+textarea:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 0 3px rgba(37,99,235,.1);
+}
+
+.options{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    margin-top:18px;
+}
+
+.option-group label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+select,input[type="color"]{
+    width:100%;
+    height:44px;
+    border:1px solid #d1d5db;
+    border-radius:7px;
+    padding:8px;
+    background:#fff;
+}
+
+.buttons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:22px;
+}
+
+button{
+    padding:13px 22px;
+    border:none;
+    border-radius:7px;
+    font-size:14px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.2s;
+}
+
+button:hover{
+    opacity:.85;
+    transform:translateY(-1px);
+}
+
+.generate-btn{
+    background:#2563eb;
+    color:#fff;
+}
+
+.download-btn{
+    background:#16a34a;
+    color:#fff;
+}
+
+.copy-btn{
+    background:#0f766e;
+    color:#fff;
+}
+
+.reset-btn{
+    background:#fee2e2;
+    color:#dc2626;
+}
+
+button:disabled{
+    opacity:.5;
+    cursor:not-allowed;
+    transform:none;
+}
+
+.result-box{
+    margin-top:28px;
+    padding:25px;
+    background:#f8fafc;
+    border:1px solid #e5e7eb;
+    border-radius:12px;
+    text-align:center;
+}
+
+.result-box h2{
+    font-size:21px;
+    margin-bottom:15px;
+    color:#172554;
+}
+
+.qr-preview{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:250px;
+    background:#fff;
+    border:1px dashed #cbd5e1;
+    border-radius:10px;
+    padding:15px;
+}
+
+#qrCanvas{
+    max-width:100%;
+    height:auto;
+    display:none;
+}
+
+#qrPlaceholder{
+    color:#94a3b8;
+    font-size:14px;
+}
+
+.status{
+    margin-top:15px;
+    color:#64748b;
+    font-size:14px;
+}
+
+.content-section{
+    background:#fff;
+    padding:28px;
+    border-radius:12px;
+    margin-top:25px;
+    box-shadow:0 4px 18px rgba(0,0,0,.03);
+}
+
+.content-section h2{
+    font-size:23px;
+    margin-bottom:12px;
+    color:#172554;
+}
+
+.content-section h3{
+    font-size:18px;
+    margin:20px 0 8px;
+}
+
+.content-section p,
+.content-section li{
+    color:#64748b;
+    margin-bottom:12px;
+}
+
+.content-section ul{
+    padding-left:22px;
+}
+
+.faq-item{
+    border-bottom:1px solid #e5e7eb;
+    padding:15px 0;
+}
+
+.faq-item:last-child{
+    border-bottom:none;
+}
+
+.faq-item h3{
+    margin:0 0 7px;
+}
+
+footer{
+    text-align:center;
+    padding:25px 15px;
+    color:#64748b;
+    margin-top:35px;
+    background:#fff;
+}
+
+footer a{
+    color:#2563eb;
+    text-decoration:none;
+    margin:0 8px;
+}
+
+@media(max-width:650px){
+    .hero h1{
+        font-size:27px;
+    }
+
+    .header-inner{
+        flex-direction:column;
+        gap:12px;
+    }
+
+    nav a{
+        margin:0 7px;
+    }
+
+    .options{
+        grid-template-columns:1fr;
+    }
+
+    .tool-box{
+        padding:18px;
+    }
+
+    .content-section{
+        padding:18px;
+    }
+
+    .buttons button{
+        flex:1 1 40%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-inner">
+        <a href="/" class="logo">ImgPDFConvertOnline</a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about-us.html">About</a>
+            <a href="/contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <h1>Free QR Code Generator</h1>
+        <p>Create QR codes for text, URLs and websites instantly.</p>
+    </section>
+
+    <section class="tool-box">
+
+        <label class="input-label" for="qrText">
+            Enter Text or Website URL
+        </label>
+
+        <textarea
+            id="qrText"
+            placeholder="Enter your website URL, text, email or any other information..."
+        ></textarea>
+
+        <div class="options">
+
+            <div class="option-group">
+                <label for="qrSize">QR Code Size</label>
+                <select id="qrSize">
+                    <option value="200">200 x 200</option>
+                    <option value="300" selected>300 x 300</option>
+                    <option value="400">400 x 400</option>
+                    <option value="500">500 x 500</option>
+                    <option value="800">800 x 800</option>
+                </select>
+            </div>
+
+            <div class="option-group">
+                <label for="qrColor">QR Code Color</label>
+                <input type="color" id="qrColor" value="#000000">
+            </div>
+
+            <div class="option-group">
+                <label for="bgColor">Background Color</label>
+                <input type="color" id="bgColor" value="#ffffff">
+            </div>
+
+            <div class="option-group">
+                <label for="errorLevel">Error Correction</label>
+                <select id="errorLevel">
+                    <option value="L">Low</option>
+                    <option value="M" selected>Medium</option>
+                    <option value="Q">Quartile</option>
+                    <option value="H">High</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="buttons">
+            <button class="generate-btn" id="generateBtn" type="button">
+                Generate QR Code
+            </button>
+
+            <button class="download-btn" id="downloadBtn" type="button" disabled>
+                Download PNG
+            </button>
+
+            <button class="copy-btn" id="copyBtn" type="button" disabled>
+                Copy QR Image
+            </button>
+
+            <button class="reset-btn" id="resetBtn" type="button">
+                Reset
+            </button>
+        </div>
+
+        <div class="result-box">
+
+            <h2>Your QR Code</h2>
+
+            <div class="qr-preview">
+                <canvas id="qrCanvas"></canvas>
+                <p id="qrPlaceholder">Your QR code will appear here.</p>
+            </div>
+
+            <p class="status" id="status">
+                Enter your text or URL to get started.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="content-section">
+
+        <h2>What Is a QR Code Generator?</h2>
+
+        <p>
+            A QR Code Generator is an online tool that converts text,
+            website URLs and other information into a scannable QR code.
+            Anyone with a smartphone camera or QR scanner can scan the
+            code to access the encoded information.
+        </p>
+
+        <p>
+            Our free QR code generator makes it easy to create and
+            download QR codes without creating an account or installing
+            additional software.
+        </p>
+
+        <h2>Features of Our QR Code Generator</h2>
+
+        <ul>
+            <li>Create QR codes from text and website URLs.</li>
+            <li>Choose different QR code sizes.</li>
+            <li>Customize QR code and background colors.</li>
+            <li>Choose error correction levels.</li>
+            <li>Download QR codes in PNG format.</li>
+            <li>Copy generated QR code images.</li>
+            <li>Works on mobile phones, tablets and computers.</li>
+            <li>Simple and easy-to-use interface.</li>
+        </ul>
+
+        <h2>How to Create a QR Code?</h2>
+
+        <ul>
+            <li>Enter your text or website URL in the input box.</li>
+            <li>Select your preferred QR code size.</li>
+            <li>Choose QR code and background colors.</li>
+            <li>Click the Generate QR Code button.</li>
+            <li>Preview your generated QR code.</li>
+            <li>Click Download PNG to save your QR code.</li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <h3>1. Is this QR code generator free?</h3>
+            <p>
+                Yes, our QR code generator is free to use. You can
+                generate and download QR codes without registration.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>2. Can I create a QR code for a website URL?</h3>
+            <p>
+                Yes, simply enter your website URL and generate a QR
+                code that can be scanned to open the website.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>3. Can I customize QR code colors?</h3>
+            <p>
+                Yes, you can choose custom foreground and background
+                colors for your QR code.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>4. Can I download QR codes?</h3>
+            <p>
+                Yes, you can download your generated QR code as a
+                PNG image.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>5. Do QR codes expire?</h3>
+            <p>
+                QR codes generated by this tool contain static
+                information. They do not expire, although an encoded
+                website or link may stop working if its destination
+                changes or becomes unavailable.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3>6. Is my information uploaded to a server?</h3>
+            <p>
+                QR generation happens in your browser using a
+                JavaScript library. The entered information is not
+                submitted to our server by this tool.
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 ImgPDFConvertOnline. All Rights Reserved.</p>
+
+    <p style="margin-top:10px">
+        <a href="/">Home</a>
+        <a href="/about-us.html">About Us</a>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/contact.html">Contact</a>
+    </p>
+</footer>
+
+<!-- QR Code Library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+const qrText = document.getElementById("qrText");
+const qrCanvas = document.getElementById("qrCanvas");
+const placeholder = document.getElementById("qrPlaceholder");
+const statusText = document.getElementById("status");
+
+const generateBtn = document.getElementById("generateBtn");
+const downloadBtn = document.getElementById("downloadBtn");
+const copyBtn = document.getElementById("copyBtn");
+const resetBtn = document.getElementById("resetBtn");
+
+let generated = false;
+let qrInstance = null;
+
+function generateQR(){
+
+    const text = qrText.value.trim();
+
+    if(!text){
+        statusText.textContent = "Please enter some text or a URL.";
+        qrText.focus();
+        return;
+    }
+
+    if(typeof QRCode === "undefined"){
+        statusText.textContent = "QR library could not load. Please check your internet connection and try again.";
+        return;
+    }
+
+    const size = Number(document.getElementById("qrSize").value);
+    const color = document.getElementById("qrColor").value;
+    const bgColor = document.getElementById("bgColor").value;
+    const errorLevel = document.getElementById("errorLevel").value;
+
+    try{
+
+        const temp = document.createElement("div");
+
+        qrInstance = new QRCode(temp,{
+            text:text,
+            width:size,
+            height:size,
+            colorDark:color,
+            colorLight:bgColor,
+            correctLevel:QRCode.CorrectLevel[errorLevel]
+        });
+
+        const sourceCanvas = temp.querySelector("canvas");
+        const sourceImage = temp.querySelector("img");
+
+        if(sourceCanvas){
+
+            qrCanvas.width = size;
+            qrCanvas.height = size;
+
+            const context = qrCanvas.getContext("2d");
+            context.drawImage(sourceCanvas,0,0,size,size);
+
+            showSuccess();
+
+        }else if(sourceImage){
+
+            sourceImage.onload = function(){
+
+                qrCanvas.width = size;
+                qrCanvas.height = size;
+
+                const context = qrCanvas.getContext("2d");
+                context.drawImage(sourceImage,0,0,size,size);
+
+                showSuccess();
+            };
+
+        }else{
+            statusText.textContent = "Unable to generate QR code. Please try again.";
+        }
+
+    }catch(error){
+        statusText.textContent = "Something went wrong. Please try different text.";
+    }
+
+}
+
+function showSuccess(){
+
+    generated = true;
+
+    qrCanvas.style.display = "block";
+    placeholder.style.display = "none";
+
+    downloadBtn.disabled = false;
+    copyBtn.disabled = false;
+
+    statusText.textContent = "QR Code generated successfully!";
+
+}
+
+generateBtn.addEventListener("click",generateQR);
+
+downloadBtn.addEventListener("click",function(){
+
+    if(!generated)return;
+
+    const link = document.createElement("a");
+
+    link.download = "my-qr-code.png";
+    link.href = qrCanvas.toDataURL("image/png");
+
+    link.click();
+
+});
+
+copyBtn.addEventListener("click",async function(){
+
+    if(!generated)return;
+
+    try{
+
+        const blob = await new Promise(resolve=>{
+            qrCanvas.toBlob(resolve,"image/png");
+        });
+
+        if(!blob){
+            throw new Error("Image could not be created");
+        }
+
+        if(!navigator.clipboard || !window.ClipboardItem){
+            statusText.textContent = "Image copy is not supported here. Please download the PNG instead.";
+            return;
+        }
+
+        await navigator.clipboard.write([
+            new ClipboardItem({
+                "image/png":blob
+            })
+        ]);
+
+        statusText.textContent = "QR image copied successfully!";
+
+    }catch(error){
+
+        statusText.textContent = "Unable to copy image. Try downloading the PNG instead.";
+
+    }
+
+});
+
+resetBtn.addEventListener("click",function(){
+
+    qrText.value = "";
+
+    qrCanvas.width = 0;
+    qrCanvas.height = 0;
+    qrCanvas.style.display = "none";
+
+    placeholder.style.display = "block";
+
+    generated = false;
+
+    downloadBtn.disabled = true;
+    copyBtn.disabled = true;
+
+    document.getElementById("qrSize").value = "300";
+    document.getElementById("qrColor").value = "#000000";
+    document.getElementById("bgColor").value = "#ffffff";
+    document.getElementById("errorLevel").value = "M";
+
+    statusText.textContent = "Enter your text or URL to get started.";
+
+});
+
+</script>
+
+</body>
+</html>
