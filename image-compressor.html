@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Free Image Compressor Online - Reduce Image Size | ImgPDFConvertOnline</title>
+  <meta name="description" content="Compress JPG, PNG and WebP images online for free. Reduce image file size while maintaining good quality. Easy, fast and simple image compressor.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://imgpdfconvertonline.com/image-compressor.html">
+
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #222; background: #f7f9fc; line-height: 1.65; }
+    header { background: #fff; padding: 17px 5%; box-shadow: 0 2px 8px #0000000d; }
+    .nav { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 15px; flex-wrap: wrap; }
+    .logo { font-size: 21px; font-weight: bold; color: #175bd3; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 15px; }
+    nav a, footer a { color: #444; text-decoration: none; font-size: 14px; }
+    nav a:hover, footer a:hover { color: #175bd3; }
+    main { max-width: 1000px; margin: 35px auto; padding: 0 18px; }
+    .hero, .tool, .content { background: white; border-radius: 13px; padding: 28px; margin-bottom: 22px; box-shadow: 0 3px 15px #00000008; }
+    h1, h2, h3 { line-height: 1.3; color: #18263b; }
+    h1 { font-size: 32px; }
+    .hero { text-align: center; }
+    .hero p { color: #596579; }
+    .tool { text-align: center; }
+    .upload { border: 2px dashed #9bb8e9; border-radius: 12px; padding: 30px 15px; background: #f6f9ff; }
+    input[type=file] { max-width: 100%; margin: 12px; }
+    input[type=range] { width: min(100%, 350px); accent-color: #175bd3; }
+    button, .download { border: 0; border-radius: 7px; padding: 12px 22px; background: #175bd3; color: white; cursor: pointer; font-size: 15px; text-decoration: none; display: inline-block; margin: 8px; }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+    .preview { max-width: 100%; max-height: 300px; margin: 15px auto; display: block; }
+    .stats { background: #f2f6ff; padding: 14px; border-radius: 8px; margin: 15px 0; }
+    .muted { color: #687386; font-size: 14px; }
+    .faq { border-bottom: 1px solid #e6eaf0; padding: 12px 0; }
+    .faq h3 { font-size: 17px; margin-bottom: 5px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; }
+    .links a { color: #175bd3; text-decoration: none; }
+    footer { background: #17263b; color: white; padding: 30px 18px; text-align: center; }
+    footer a { color: #e4eaf5; margin: 7px; display: inline-block; }
+    @media(max-width:600px) { h1 { font-size: 26px; } .hero,.tool,.content { padding: 20px; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="/">ImgPDFConvertOnline</a>
+    <nav aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/image-compressor.html">Image Compressor</a>
+      <a href="/image-resizer.html">Image Resizer</a>
+      <a href="/pdf-merger.html">PDF Merger</a>
+      <a href="/pdf-splitter.html">PDF Splitter</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <p><a href="/">Home</a> / Image Compressor</p>
+    <h1>Free Image Compressor Online</h1>
+    <p>Reduce the size of your JPG, PNG and WebP images online. Choose your preferred quality and download a smaller image in seconds.</p>
+  </div>
+
+  <section class="tool">
+    <h2>Compress Your Image</h2>
+    <div class="upload">
+      <p><strong>Select an image to get started</strong></p>
+      <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp">
+      <p class="muted">Supported formats: JPG, PNG and WebP</p>
+    </div>
+
+    <div id="controls" hidden>
+      <img id="preview" class="preview" alt="Selected image preview">
+      <p id="originalInfo"></p>
+      <label for="quality"><strong>Compression quality: <span id="qualityValue">70</span>%</strong></label><br>
+      <input type="range" id="quality" min="10" max="100" value="70">
+      <p class="muted">Lower quality usually creates a smaller file.</p>
+      <button id="compressBtn">Compress Image</button>
+      <div id="result" aria-live="polite"></div>
+    </div>
+    <p id="error" role="alert" style="color:#c62828"></p>
+  </section>
+
+  <section class="content">
+    <h2>What Is an Image Compressor?</h2>
+    <p>An image compressor reduces the file size of a digital image. Smaller images can take less storage space and may load faster on websites. This free online image compressor lets you adjust output quality and create a compressed image without installing desktop software.</p>
+
+    <h2>How to Compress an Image Online</h2>
+    <ol>
+      <li>Select a JPG, PNG or WebP image from your device.</li>
+      <li>Choose the compression quality using the slider.</li>
+      <li>Click the Compress Image button.</li>
+      <li>Review the resulting image and file size.</li>
+      <li>Click Download to save the compressed image.</li>
+    </ol>
+
+    <h2>Features of This Image Compressor</h2>
+    <ul>
+      <li>Free image compression in your browser.</li>
+      <li>Supports common JPG, PNG and WebP input images.</li>
+      <li>Adjustable output quality.</li>
+      <li>Displays original and compressed file sizes.</li>
+      <li>Download the resulting image to your device.</li>
+      <li>No account required.</li>
+    </ul>
+
+    <h2>Why Should You Compress Images?</h2>
+    <p>Large image files can use significant storage and bandwidth. Compressing images can help prepare pictures for websites, email attachments and online sharing. Always check the final image because excessive compression can reduce visual quality.</p>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq"><h3>1. Is this image compressor free?</h3><p>Yes. You can use this browser-based image compression tool without paying or creating an account.</p></div>
+    <div class="faq"><h3>2. Which image formats are supported?</h3><p>The tool accepts JPG, PNG and WebP images. The downloaded result is exported as WebP.</p></div>
+    <div class="faq"><h3>3. Does compression reduce image quality?</h3><p>It can. Lower quality settings generally produce smaller files but may introduce visible compression artifacts.</p></div>
+    <div class="faq"><h3>4. Can I compress images on my phone?</h3><p>Yes. The page is designed to work in modern mobile browsers as well as desktop browsers.</p></div>
+    <div class="faq"><h3>5. Do I need to install software?</h3><p>No installation is needed. The compression is performed using your browser's canvas feature.</p></div>
+    <div class="faq"><h3>6. Are my images uploaded to a server?</h3><p>This page processes the selected image locally in your browser. It does not send the image to this website's server.</p></div>
+    <div class="faq"><h3>7. Why is the compressed file sometimes larger?</h3><p>Some source images are already highly optimized. Converting them to another format can occasionally increase file size.</p></div>
+    <div class="faq"><h3>8. Can I compress very large images?</h3><p>Processing limits depend on your device's available memory and browser. Very large images may take longer or fail to process.</p></div>
+  </section>
+
+  <section class="content">
+    <h2>Explore More Free Tools</h2>
+    <div class="links">
+      <a href="/image-resizer.html">Image Resizer</a>
+      <a href="/pdf-merger.html">PDF Merger</a>
+      <a href="/pdf-splitter.html">PDF Splitter</a>
+      <a href="/word-counter.html">Word Counter</a>
+      <a href="/qr-generator.html">QR Generator</a>
+      <a href="/age-calculator.html">Age Calculator</a>
+      <a href="/text-case-converter.html">Text Case Converter</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> ImgPDFConvertOnline. All rights reserved.</p>
+  <a href="/">Home</a>
+  <a href="/about-us.html">About Us</a>
+  <a href="/contact-us.html">Contact Us</a>
+  <a href="/privacy-policy.html">Privacy Policy</a>
+  <a href="/terms-and-conditions.html">Terms & Conditions</a>
+  <a href="/disclaimer.html">Disclaimer</a>
+</footer>
+
+<script>
+  const fileInput = document.getElementById('fileInput');
+  const controls = document.getElementById('controls');
+  const preview = document.getElementById('preview');
+  const quality = document.getElementById('quality');
+  const qualityValue = document.getElementById('qualityValue');
+  const error = document.getElementById('error');
+  let selectedFile = null;
+  let previewURL = null;
+  let outputURL = null;
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function formatSize(bytes) {
+    if (bytes < 1024) return bytes + ' B';
+    if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+    return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+  }
+
+  fileInput.addEventListener('change', () => {
+    error.textContent = '';
+    const file = fileInput.files[0];
+    if (!file) return;
+
+    if (!['image/jpeg','image/png','image/webp'].includes(file.type)) {
+      error.textContent = 'Please select a valid JPG, PNG or WebP image.';
+      return;
+    }
+    if (file.size > 20 * 1024 * 1024) {
+      error.textContent = 'Please select an image smaller than 20 MB.';
+      return;
+    }
+
+    selectedFile = file;
+    if (previewURL) URL.revokeObjectURL(previewURL);
+    if (outputURL) URL.revokeObjectURL(outputURL);
+    previewURL = URL.createObjectURL(file);
+    preview.src = previewURL;
+    document.getElementById('originalInfo').textContent =
+      'Original file: ' + formatSize(file.size);
+    document.getElementById('result').textContent = '';
+    controls.hidden = false;
+  });
+
+  quality.addEventListener('input', () => {
+    qualityValue.textContent = quality.value;
+  });
+
+  document.getElementById('compressBtn').addEventListener('click', () => {
+    if (!selectedFile) return;
+    error.textContent = '';
+    const button = document.getElementById('compressBtn');
+    button.disabled = true;
+    button.textContent = 'Compressing...';
+
+    const img = new Image();
+    img.onload = () => {
+      try {
+        const canvas = document.createElement('canvas');
+        canvas.width = img.naturalWidth;
+        canvas.height = img.naturalHeight;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0);
+
+        canvas.toBlob(blob => {
+          button.disabled = false;
+          button.textContent = 'Compress Image';
+          if (!blob) {
+            error.textContent = 'Compression failed. Please try another image.';
+            return;
+          }
+          if (outputURL) URL.revokeObjectURL(outputURL);
+          outputURL = URL.createObjectURL(blob);
+
+          const reduction = ((1 - blob.size / selectedFile.size) * 100).toFixed(1);
+          const result = document.getElementById('result');
+          result.innerHTML = '';
+
+          const info = document.createElement('div');
+          info.className = 'stats';
+          info.textContent = 'Original: ' + formatSize(selectedFile.size) +
+            ' | Compressed: ' + formatSize(blob.size) +
+            ' | ' + (reduction >= 0 ? reduction + '% smaller' : Math.abs(reduction) + '% larger');
+
+          const link = document.createElement('a');
+          link.className = 'download';
+          link.href = outputURL;
+          link.download = 'compressed-image.webp';
+          link.textContent = 'Download Compressed Image';
+
+          result.append(info, link);
+        }, 'image/webp', Number(quality.value) / 100);
+      } catch (e) {
+        button.disabled = false;
+        button.textContent = 'Compress Image';
+        error.textContent = 'Unable to process this image in your browser.';
+      }
+    };
+    img.onerror = () => {
+      button.disabled = false;
+      button.textContent = 'Compress Image';
+      error.textContent = 'Could not read this image.';
+    };
+    img.src = previewURL;
+  });
+
+  window.addEventListener('beforeunload', () => {
+    if (previewURL) URL.revokeObjectURL(previewURL);
+    if (outputURL) URL.revokeObjectURL(outputURL);
+  });
+</script>
+</body>
+</html>
