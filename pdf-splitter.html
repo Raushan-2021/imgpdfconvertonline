@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free PDF Splitter Online - Extract PDF Pages | ImgPDFConvertOnline</title>
+<meta name="description" content="Split PDF files online for free. Extract selected pages or separate page ranges from your PDF document and download a new PDF easily.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://imgpdfconvertonline.com/pdf-splitter.html">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f6f8fc;color:#222;line-height:1.65}
+header{background:#fff;padding:17px 5%;box-shadow:0 2px 8px #0001}
+.nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:21px;font-weight:bold;color:#175bd3;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:15px}
+nav a,footer a{font-size:14px;color:#444;text-decoration:none}
+nav a:hover,footer a:hover{color:#175bd3}
+main{max-width:1000px;margin:35px auto;padding:0 18px}
+.hero,.tool,.content{background:white;border-radius:13px;padding:28px;margin-bottom:22px;box-shadow:0 3px 15px #00000008}
+.hero{text-align:center}
+h1,h2,h3{color:#18263b;line-height:1.3}
+h1{font-size:32px}
+.hero p{color:#596579}
+.upload{border:2px dashed #9bb8e9;border-radius:12px;padding:28px;background:#f6f9ff;text-align:center}
+input[type=file]{max-width:100%;margin:12px}
+input[type=text]{width:100%;padding:13px;border:1px solid #ccd4e0;border-radius:7px;font-size:15px}
+button,.download{border:0;border-radius:7px;padding:12px 20px;background:#175bd3;color:white;cursor:pointer;font-size:14px;display:inline-block;margin:8px 4px;text-decoration:none}
+button:disabled{opacity:.5;cursor:not-allowed}
+.stats{background:#f1f5ff;padding:14px;border-radius:8px;margin:15px 0}
+.muted{color:#687386;font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:13px}
+.links a{color:#175bd3;text-decoration:none}
+.faq{border-bottom:1px solid #e6eaf0;padding:12px 0}
+.faq h3{font-size:17px;margin-bottom:5px}
+footer{background:#17263b;color:white;padding:30px 18px;text-align:center}
+footer a{color:#e4eaf5;margin:7px;display:inline-block}
+@media(max-width:600px){h1{font-size:26px}.hero,.tool,.content{padding:20px}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="nav">
+<a class="logo" href="/">ImgPDFConvertOnline</a>
+<nav aria-label="Main navigation">
+<a href="/">Home</a>
+<a href="/image-compressor.html">Image Compressor</a>
+<a href="/image-resizer.html">Image Resizer</a>
+<a href="/pdf-merger.html">PDF Merger</a>
+<a href="/pdf-splitter.html">PDF Splitter</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<p><a href="/">Home</a> / PDF Splitter</p>
+<h1>Free PDF Splitter Online</h1>
+<p>Extract selected pages from your PDF documents. Choose individual pages or enter custom page ranges to create a new PDF file.</p>
+</section>
+
+<section class="tool">
+
+<h2>Split Your PDF File</h2>
+
+<div class="upload">
+<p><strong>Select a PDF document</strong></p>
+<input type="file" id="fileInput" accept="application/pdf,.pdf">
+<p class="muted">Select one PDF file. Maximum file size: 50 MB.</p>
+</div>
+
+<div id="editor" hidden>
+
+<div class="stats" id="pdfInfo"></div>
+
+<h3>Enter Page Numbers or Ranges</h3>
+
+<p class="muted">
+Enter page numbers separated by commas or use a hyphen for a range.
+Example: 1, 3, 5-8
+</p>
+
+<input type="text" id="pageRanges" placeholder="Example: 1, 3, 5-8">
+
+<p class="muted">
+Page numbers start from 1. Pages will be extracted in the order entered.
+</p>
+
+<button id="splitBtn">Split PDF</button>
+<button id="clearBtn" style="background:#667085">Clear</button>
+
+<div id="result" aria-live="polite"></div>
+</div>
+
+<p id="error" role="alert" style="color:#c62828"></p>
+
+</section>
+
+<section class="content">
+
+<h2>What Is a PDF Splitter?</h2>
+
+<p>A PDF splitter is an online tool that extracts selected pages from a PDF document and creates a separate PDF file. It can help when you only need specific pages from a large report, book, invoice or study document.</p>
+
+<h2>How to Split a PDF Online</h2>
+
+<ol>
+<li>Select a PDF document from your device.</li>
+<li>Wait for the document to load and display its page count.</li>
+<li>Enter the page numbers or ranges you want to extract.</li>
+<li>Click the Split PDF button.</li>
+<li>Download your newly created PDF document.</li>
+</ol>
+
+<h2>Examples of Page Selection</h2>
+
+<ul>
+<li><strong>1, 3, 5:</strong> Extract pages 1, 3 and 5.</li>
+<li><strong>1-5:</strong> Extract pages 1 through 5.</li>
+<li><strong>2, 5-8:</strong> Extract page 2 and pages 5 through 8.</li>
+<li><strong>1-3, 7-9:</strong> Extract pages 1 to 3 and 7 to 9.</li>
+</ul>
+
+<h2>Features of Our PDF Splitter</h2>
+
+<ul>
+<li>Extract individual PDF pages.</li>
+<li>Select custom page ranges.</li>
+<li>Combine multiple ranges in one output.</li>
+<li>Display the total number of PDF pages.</li>
+<li>Create a separate downloadable PDF.</li>
+<li>Browser-based PDF processing.</li>
+<li>No account or software installation required.</li>
+</ul>
+
+<h2>Why Extract Pages From a PDF?</h2>
+
+<p>Sometimes a PDF document contains more information than you need. Extracting selected pages helps create a smaller, more focused document. You can use this tool to separate chapters, select report pages or save specific sections of a document.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq">
+<h3>1. Is this PDF splitter free?</h3>
+<p>Yes. You can extract PDF pages online without creating an account or paying a fee.</p>
+</div>
+
+<div class="faq">
+<h3>2. Can I extract individual pages?</h3>
+<p>Yes. Enter individual page numbers separated by commas, such as 1, 3, 5.</p>
+</div>
+
+<div class="faq">
+<h3>3. Can I extract a range of pages?</h3>
+<p>Yes. Enter a range such as 2-8 to extract pages 2 through 8.</p>
+</div>
+
+<div class="faq">
+<h3>4. Can I select multiple page ranges?</h3>
+<p>Yes. You can combine individual pages and multiple ranges in one selection.</p>
+</div>
+
+<div class="faq">
+<h3>5. Will the original PDF be changed?</h3>
+<p>No. The tool creates a separate PDF file. Your original document remains unchanged.</p>
+</div>
+
+<div class="faq">
+<h3>6. Are my PDF files uploaded to a server?</h3>
+<p>This page processes the selected document locally in your browser using JavaScript and pdf-lib. It does not intentionally send the PDF to this website's server.</p>
+</div>
+
+<div class="faq">
+<h3>7. Can I split password-protected PDFs?</h3>
+<p>Password-protected PDF documents may not be supported. Use an accessible PDF file to extract pages.</p>
+</div>
+
+<div class="faq">
+<h3>8. What is the maximum PDF file size?</h3>
+<p>This page accepts files up to 50 MB. Processing capacity can also depend on your browser and device memory.</p>
+</div>
+
+</section>
+
+<section class="content">
+<h2>Explore More Free Tools</h2>
+
+<div class="links">
+<a href="/image-compressor.html">Image Compressor</a>
+<a href="/image-resizer.html">Image Resizer</a>
+<a href="/pdf-merger.html">PDF Merger</a>
+<a href="/word-counter.html">Word Counter</a>
+<a href="/qr-generator.html">QR Generator</a>
+<a href="/age-calculator.html">Age Calculator</a>
+<a href="/text-case-converter.html">Text Case Converter</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© <span id="year"></span> ImgPDFConvertOnline. All rights reserved.</p>
+<a href="/">Home</a>
+<a href="/about-us.html">About Us</a>
+<a href="/contact-us.html">Contact Us</a>
+<a href="/privacy-policy.html">Privacy Policy</a>
+<a href="/terms-and-conditions.html">Terms & Conditions</a>
+<a href="/disclaimer.html">Disclaimer</a>
+</footer>
+
+<script>
+const fileInput = document.getElementById('fileInput');
+const editor = document.getElementById('editor');
+const pageRanges = document.getElementById('pageRanges');
+const error = document.getElementById('error');
+
+let selectedFile = null;
+let totalPages = 0;
+let pdfBytes = null;
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+function formatSize(bytes) {
+if (bytes < 1024) return bytes + ' B';
+if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+}
+
+fileInput.addEventListener('change', async () => {
+error.textContent = '';
+editor.hidden = true;
+selectedFile = null;
+pdfBytes = null;
+totalPages = 0;
+
+const file = fileInput.files[0];
+if (!file) return;
+
+if (file.type !== 'application/pdf' &&
+!file.name.toLowerCase().endsWith('.pdf')) {
+error.textContent = 'Please select a valid PDF document.';
+return;
+}
+
+if (file.size === 0 || file.size > 50 * 1024 * 1024) {
+error.textContent = 'Please select a non-empty PDF smaller than 50 MB.';
+return;
+}
+
+try {
+if (!window.PDFLib) {
+throw new Error('PDF library could not be loaded. Check your internet connection.');
+}
+
+selectedFile = file;
+pdfBytes = await file.arrayBuffer();
+
+const pdfDoc = await PDFLib.PDFDocument.load(pdfBytes);
+totalPages = pdfDoc.getPageCount();
+
+document.getElementById('pdfInfo').textContent =
+'File: ' + file.name +
+' | Total pages: ' + totalPages +
+' | Size: ' + formatSize(file.size);
+
+pageRanges.value = '';
+editor.hidden = false;
+
+} catch (e) {
+selectedFile = null;
+pdfBytes = null;
+error.textContent = 'Unable to open this PDF. It may be invalid or password protected.';
+}
+});
+
+function parsePageRanges(value) {
+const pages = new Set();
+const parts = value.split(',');
+
+for (const part of parts) {
+const item = part.trim();
+if (!item) throw new Error('Please enter valid page numbers.');
+
+const match = item.match(/^(\d+)(?:\s*-\s*(\d+))?$/);
+
+if (!match) {
+throw new Error('Invalid format. Use examples like 1, 3, 5-8.');
+}
+
+const start = Number(match[1]);
+const end = match[2] ? Number(match[2]) : start;
+
+if (start < 1 || end < start || end > totalPages) {
+throw new Error('Page numbers must be between 1 and ' + totalPages + '.');
+}
+
+for (let page = start; page <= end; page++) {
+pages.add(page);
+}
+}
+
+return Array.from(pages).sort((a,b) => a-b);
+}
+
+document.getElementById('splitBtn').addEventListener('click', async () => {
+error.textContent = '';
+
+if (!selectedFile || !pdfBytes) {
+error.textContent = 'Please select a PDF first.';
+return;
+}
+
+const btn = document.getElementById('splitBtn');
+btn.disabled = true;
+btn.textContent = 'Splitting...';
+
+try {
+if (!window.PDFLib) throw new Error('PDF library unavailable.');
+
+const selectedPages = parsePageRanges(pageRanges.value);
+if (!selectedPages.length) throw new Error('Please select at least one page.');
+
+const sourcePdf = await PDFLib.PDFDocument.load(pdfBytes);
+const outputPdf = await PDFLib.PDFDocument.create();
+
+const zeroBasedIndexes = selectedPages.map(page => page - 1);
+const copiedPages = await outputPdf.copyPages(sourcePdf, zeroBasedIndexes);
+
+copiedPages.forEach(page => outputPdf.addPage(page));
+
+const outputBytes = await outputPdf.save();
+const blob = new Blob([outputBytes], {type:'application/pdf'});
+
+const oldLink = document.getElementById('downloadLink');
+if (oldLink) URL.revokeObjectURL(oldLink.href);
+
+const result = document.getElementById('result');
+result.textContent = '';
+
+const info = document.createElement('div');
+info.className = 'stats';
+info.textContent = 'Successfully extracted ' +
+selectedPages.length + ' page(s). Output size: ' + formatSize(blob.size);
+
+const link = document.createElement('a');
+link.id = 'downloadLink';
+link.className = 'download';
+link.href = URL.createObjectURL(blob);
+link.download = 'split-document.pdf';
+link.textContent = 'Download Split PDF';
+
+result.append(info, link);
+
+} catch (e) {
+error.textContent = e.message || 'Unable to split this PDF.';
+} finally {
+btn.disabled = false;
+btn.textContent = 'Split PDF';
+}
+});
+
+document.getElementById('clearBtn').addEventListener('click', () => {
+selectedFile = null;
+pdfBytes = null;
+totalPages = 0;
+fileInput.value = '';
+pageRanges.value = '';
+editor.hidden = true;
+error.textContent = '';
+document.getElementById('result').textContent = '';
+});
+
+</script>
+
+</body>
+</html>
