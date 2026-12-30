@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free PDF Merger Online - Combine PDF Files | ImgPDFConvertOnline</title>
+<meta name="description" content="Merge multiple PDF files into one document online for free. Combine PDF files, arrange their order and download your merged PDF easily.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://imgpdfconvertonline.com/pdf-merger.html">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f6f8fc;color:#222;line-height:1.65}
+header{background:#fff;padding:17px 5%;box-shadow:0 2px 8px #0001}
+.nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:21px;font-weight:bold;color:#175bd3;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:15px}
+nav a,footer a{font-size:14px;color:#444;text-decoration:none}
+nav a:hover,footer a:hover{color:#175bd3}
+main{max-width:1000px;margin:35px auto;padding:0 18px}
+.hero,.tool,.content{background:white;border-radius:13px;padding:28px;margin-bottom:22px;box-shadow:0 3px 15px #00000008}
+.hero{text-align:center}
+h1,h2,h3{color:#18263b;line-height:1.3}
+h1{font-size:32px}
+.hero p{color:#596579}
+.upload{border:2px dashed #9bb8e9;border-radius:12px;padding:28px;background:#f6f9ff;text-align:center}
+input[type=file]{max-width:100%;margin:12px}
+button,.download{border:0;border-radius:7px;padding:11px 19px;background:#175bd3;color:white;cursor:pointer;font-size:14px;display:inline-block;margin:5px;text-decoration:none}
+button:disabled{opacity:.5;cursor:not-allowed}
+.file-list{margin:20px 0;padding:0;list-style:none}
+.file-item{background:#f2f6ff;border-radius:8px;padding:12px;margin:9px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.file-name{overflow-wrap:anywhere;flex:1;min-width:100px}
+.file-actions{display:flex;gap:5px;flex-wrap:wrap}
+.file-actions button{padding:7px 11px;margin:2px}
+.remove{background:#d94343}
+.stats{background:#f1f5ff;padding:14px;border-radius:8px;margin:15px 0}
+.muted{color:#687386;font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:13px}
+.links a{color:#175bd3;text-decoration:none}
+.faq{border-bottom:1px solid #e6eaf0;padding:12px 0}
+.faq h3{font-size:17px;margin-bottom:5px}
+footer{background:#17263b;color:white;padding:30px 18px;text-align:center}
+footer a{color:#e4eaf5;margin:7px;display:inline-block}
+@media(max-width:600px){h1{font-size:26px}.hero,.tool,.content{padding:20px}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="nav">
+<a class="logo" href="/">ImgPDFConvertOnline</a>
+<nav aria-label="Main navigation">
+<a href="/">Home</a>
+<a href="/image-compressor.html">Image Compressor</a>
+<a href="/image-resizer.html">Image Resizer</a>
+<a href="/pdf-merger.html">PDF Merger</a>
+<a href="/pdf-splitter.html">PDF Splitter</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<p><a href="/">Home</a> / PDF Merger</p>
+<h1>Free PDF Merger Online</h1>
+<p>Combine multiple PDF documents into a single PDF file. Add your documents, arrange their order and download your merged PDF easily.</p>
+</section>
+
+<section class="tool">
+<h2>Merge PDF Files</h2>
+
+<div class="upload">
+<p><strong>Select multiple PDF files</strong></p>
+<input type="file" id="fileInput" accept="application/pdf,.pdf" multiple>
+<p class="muted">Select at least two PDF files to merge.</p>
+</div>
+
+<div id="fileSection" hidden>
+<h3>Selected PDF Files</h3>
+<p class="muted">Use the Up and Down buttons to arrange the order of your documents.</p>
+<ul class="file-list" id="fileList"></ul>
+
+<div class="stats" id="fileInfo"></div>
+
+<button id="mergeBtn">Merge PDF Files</button>
+<button id="clearBtn" style="background:#667085">Clear All</button>
+<div id="result" aria-live="polite"></div>
+</div>
+
+<p id="error" role="alert" style="color:#c62828"></p>
+</section>
+
+<section class="content">
+
+<h2>What Is a PDF Merger?</h2>
+<p>A PDF merger is a tool that combines two or more PDF documents into one file. It is useful when you have separate documents, reports, invoices or study materials that you want to organize into a single PDF document.</p>
+
+<h2>How to Merge PDF Files Online</h2>
+<ol>
+<li>Click the file selection area.</li>
+<li>Select two or more PDF documents from your device.</li>
+<li>Review the selected files in the list.</li>
+<li>Use the Up and Down buttons to arrange the document order.</li>
+<li>Remove any file you do not want to include.</li>
+<li>Click Merge PDF Files.</li>
+<li>Download your combined PDF document.</li>
+</ol>
+
+<h2>Features of Our PDF Merger</h2>
+<ul>
+<li>Combine multiple PDF documents into one file.</li>
+<li>Arrange the order of selected documents.</li>
+<li>Remove unwanted files before merging.</li>
+<li>See selected file names and file sizes.</li>
+<li>Download the final merged PDF.</li>
+<li>Browser-based document processing.</li>
+<li>No account or software installation required.</li>
+</ul>
+
+<h2>Why Combine PDF Documents?</h2>
+<p>Combining PDF files can make document management easier. For example, you can join separate chapters of a study guide, combine invoices into one document or organize multiple reports into a single file. Always check the merged document before sharing it.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq">
+<h3>1. Is this PDF merger free?</h3>
+<p>Yes. You can combine PDF documents using this online tool without creating an account or paying a fee.</p>
+</div>
+
+<div class="faq">
+<h3>2. Can I merge more than two PDF files?</h3>
+<p>Yes. You can select multiple PDF documents and combine them into one file. Practical limits depend on your browser and device memory.</p>
+</div>
+
+<div class="faq">
+<h3>3. Can I change the order of PDF files?</h3>
+<p>Yes. Use the Up and Down buttons beside each selected document before merging.</p>
+</div>
+
+<div class="faq">
+<h3>4. Will merging reduce PDF quality?</h3>
+<p>The tool copies pages from the selected PDF documents into a new PDF. It does not intentionally compress the page content.</p>
+</div>
+
+<div class="faq">
+<h3>5. Do I need to install software?</h3>
+<p>No installation is required. The merging process uses JavaScript in your browser.</p>
+</div>
+
+<div class="faq">
+<h3>6. Are my PDF files uploaded to a server?</h3>
+<p>This page processes PDF files locally in your browser using the pdf-lib JavaScript library. Files are not intentionally sent to this website's server.</p>
+</div>
+
+<div class="faq">
+<h3>7. Can I merge password-protected PDFs?</h3>
+<p>Password-protected documents may not be supported by this tool. Use an accessible PDF document before merging.</p>
+</div>
+
+<div class="faq">
+<h3>8. Does the merged PDF preserve the original pages?</h3>
+<p>The tool copies the pages from the selected documents in the chosen order. Review the output to ensure that it meets your requirements.</p>
+</div>
+
+</section>
+
+<section class="content">
+<h2>Explore More Free Tools</h2>
+<div class="links">
+<a href="/image-compressor.html">Image Compressor</a>
+<a href="/image-resizer.html">Image Resizer</a>
+<a href="/pdf-splitter.html">PDF Splitter</a>
+<a href="/word-counter.html">Word Counter</a>
+<a href="/qr-generator.html">QR Generator</a>
+<a href="/age-calculator.html">Age Calculator</a>
+<a href="/text-case-converter.html">Text Case Converter</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© <span id="year"></span> ImgPDFConvertOnline. All rights reserved.</p>
+<a href="/">Home</a>
+<a href="/about-us.html">About Us</a>
+<a href="/contact-us.html">Contact Us</a>
+<a href="/privacy-policy.html">Privacy Policy</a>
+<a href="/terms-and-conditions.html">Terms & Conditions</a>
+<a href="/disclaimer.html">Disclaimer</a>
+</footer>
+
+<script>
+const fileInput = document.getElementById('fileInput');
+const fileSection = document.getElementById('fileSection');
+const fileList = document.getElementById('fileList');
+const fileInfo = document.getElementById('fileInfo');
+const error = document.getElementById('error');
+
+let files = [];
+let outputURL = null;
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+function formatSize(bytes) {
+if (bytes < 1024) return bytes + ' B';
+if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+return (bytes / (1024 * 1024)).toFixed(2) + ' MB';
+}
+
+function renderFiles() {
+fileList.textContent = '';
+
+files.forEach((file, index) => {
+const li = document.createElement('li');
+li.className = 'file-item';
+
+const name = document.createElement('span');
+name.className = 'file-name';
+name.textContent = (index + 1) + '. ' + file.name +
+' (' + formatSize(file.size) + ')';
+
+const actions = document.createElement('div');
+actions.className = 'file-actions';
+
+const up = document.createElement('button');
+up.textContent = '↑';
+up.setAttribute('aria-label', 'Move ' + file.name + ' up');
+up.disabled = index === 0;
+up.addEventListener('click', () => moveFile(index, -1));
+
+const down = document.createElement('button');
+down.textContent = '↓';
+down.setAttribute('aria-label', 'Move ' + file.name + ' down');
+down.disabled = index === files.length - 1;
+down.addEventListener('click', () => moveFile(index, 1));
+
+const remove = document.createElement('button');
+remove.textContent = 'Remove';
+remove.className = 'remove';
+remove.addEventListener('click', () => {
+files.splice(index, 1);
+renderFiles();
+});
+
+actions.append(up, down, remove);
+li.append(name, actions);
+fileList.appendChild(li);
+});
+
+const total = files.reduce((sum, file) => sum + file.size, 0);
+fileInfo.textContent = files.length + ' PDF file(s) selected | Total size: ' + formatSize(total);
+
+fileSection.hidden = files.length === 0;
+}
+
+function moveFile(index, direction) {
+const newIndex = index + direction;
+if (newIndex < 0 || newIndex >= files.length) return;
+[files[index], files[newIndex]] = [files[newIndex], files[index]];
+renderFiles();
+}
+
+fileInput.addEventListener('change', () => {
+error.textContent = '';
+const selected = Array.from(fileInput.files);
+
+for (const file of selected) {
+if (file.type !== 'application/pdf' &&
+!file.name.toLowerCase().endsWith('.pdf')) {
+error.textContent = 'Please select valid PDF files only.';
+fileInput.value = '';
+return;
+}
+}
+
+if (files.length + selected.length > 20) {
+error.textContent = 'You can select up to 20 PDF files.';
+fileInput.value = '';
+return;
+}
+
+if (selected.some(file => file.size === 0 || file.size > 50 * 1024 * 1024)) {
+error.textContent = 'Each PDF must be smaller than 50 MB and must not be empty.';
+fileInput.value = '';
+return;
+}
+
+files.push(...selected);
+document.getElementById('result').textContent = '';
+if (outputURL) {
+URL.revokeObjectURL(outputURL);
+outputURL = null;
+}
+renderFiles();
+fileInput.value = '';
+});
+
+document.getElementById('clearBtn').addEventListener('click', () => {
+files = [];
+renderFiles();
+error.textContent = '';
+document.getElementById('result').textContent = '';
+if (outputURL) {
+URL.revokeObjectURL(outputURL);
+outputURL = null;
+}
+});
+
+document.getElementById('mergeBtn').addEventListener('click', async () => {
+error.textContent = '';
+
+if (files.length < 2) {
+error.textContent = 'Please select at least two PDF files.';
+return;
+}
+
+const btn = document.getElementById('mergeBtn');
+btn.disabled = true;
+btn.textContent = 'Merging...';
+
+try {
+if (!window.PDFLib) {
+throw new Error('PDF library could not be loaded. Check your internet connection.');
+}
+
+const mergedPdf = await PDFLib.PDFDocument.create();
+
+for (const file of files) {
+const bytes = await file.arrayBuffer();
+const sourcePdf = await PDFLib.PDFDocument.load(bytes);
+const pages = await mergedPdf.copyPages(sourcePdf, sourcePdf.getPageIndices());
+
+pages.forEach(page => mergedPdf.addPage(page));
+}
+
+const mergedBytes = await mergedPdf.save();
+const blob = new Blob([mergedBytes], {type: 'application/pdf'});
+
+if (outputURL) URL.revokeObjectURL(outputURL);
+outputURL = URL.createObjectURL(blob);
+
+const result = document.getElementById('result');
+result.textContent = '';
+
+const info = document.createElement('div');
+info.className = 'stats';
+info.textContent = 'Successfully merged ' + files.length +
+' PDF files. Final size: ' + formatSize(blob.size);
+
+const link = document.createElement('a');
+link.className = 'download';
+link.href = outputURL;
+link.download = 'merged-document.pdf';
+link.textContent = 'Download Merged PDF';
+
+result.append(info, link);
+
+} catch (e) {
+error.textContent = 'Unable to merge PDFs. Please check that the files are valid and are not password protected. ' + e.message;
+} finally {
+btn.disabled = false;
+btn.textContent = 'Merge PDF Files';
+}
+});
+
+window.addEventListener('beforeunload', () => {
+if (outputURL) URL.revokeObjectURL(outputURL);
+});
+</script>
+
+</body>
+</html>
