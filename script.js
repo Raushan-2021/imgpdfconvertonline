@@ -390,3 +390,18 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+
+
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.addEventListener('toggle', function() {
+      if (this.open) {
+        const group = this.closest('.faq-group');
+        group.querySelectorAll('.faq-item').forEach(other => {
+          if (other !== this) {
+            other.removeAttribute('open');
+          }
+        });
+      }
+    });
+  });
+
