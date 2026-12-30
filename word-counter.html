@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Word Counter - Count Words & Characters</title>
+<meta name="description" content="Use our free online word counter to count words, characters, sentences, paragraphs and reading time instantly.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://imgpdfconvertonline.com/word-counter.html">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f5f7fb;color:#202938;line-height:1.6}
+header{background:#fff;padding:18px 20px;border-bottom:1px solid #eee}
+.header-inner{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:bold;color:#2563eb;text-decoration:none}
+nav a{color:#374151;text-decoration:none;margin-left:18px;font-size:14px}
+.container{max-width:1000px;margin:40px auto;padding:0 18px}
+.hero{text-align:center;margin-bottom:30px}
+.hero h1{font-size:34px;margin-bottom:10px;color:#172554}
+.hero p{color:#64748b}
+.tool-box,.content-section{background:#fff;border-radius:14px;padding:25px;box-shadow:0 5px 25px rgba(0,0,0,.05)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:22px}
+.stat-card{background:#eff6ff;padding:18px 10px;text-align:center;border-radius:10px}
+.stat-card h3{color:#2563eb;font-size:27px}
+.stat-card p{font-size:13px;color:#475569}
+.editor-label{font-weight:bold;display:block;margin-bottom:10px}
+textarea{width:100%;min-height:300px;resize:vertical;padding:18px;border:1px solid #d1d5db;border-radius:10px;outline:none;font-size:16px;line-height:1.7;font-family:Arial}
+textarea:focus{border-color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.1)}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+button{border:none;padding:12px 23px;border-radius:7px;font-size:14px;font-weight:bold;cursor:pointer}
+.copy-btn{background:#2563eb;color:white}
+.clear-btn{background:#fee2e2;color:#dc2626}
+button:hover{opacity:.85}
+.extra-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}
+.extra-card{background:#f8fafc;padding:16px;border-radius:9px;border:1px solid #e5e7eb}
+.extra-card span{display:block;color:#64748b;font-size:13px}
+.extra-card strong{font-size:19px;color:#172554;overflow-wrap:anywhere}
+.content-section{margin-top:25px}
+.content-section h2{font-size:23px;margin-bottom:12px;color:#172554}
+.content-section h3{font-size:18px;margin:20px 0 8px}
+.content-section p,.content-section li{color:#64748b;margin-bottom:12px}
+.content-section ul{padding-left:22px}
+.faq-item{border-bottom:1px solid #e5e7eb;padding:15px 0}
+.faq-item:last-child{border:0}
+.faq-item h3{margin:0 0 7px}
+footer{text-align:center;padding:25px 15px;color:#64748b;margin-top:35px;background:#fff}
+footer a{color:#2563eb;text-decoration:none;margin:0 8px}
+@media(max-width:650px){
+.hero h1{font-size:27px}
+.stats{grid-template-columns:repeat(2,1fr);gap:10px}
+.extra-stats{grid-template-columns:repeat(2,1fr)}
+.tool-box,.content-section{padding:16px}
+textarea{min-height:240px}
+.header-inner{flex-direction:column;gap:12px}
+nav a{margin:0 7px}
+}
+@media(max-width:380px){.extra-stats{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-inner">
+<a href="/" class="logo">ImgPDFConvertOnline</a>
+<nav>
+<a href="/">Home</a>
+<a href="/about-us.html">About</a>
+<a href="/contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+
+<section class="hero">
+<h1>Free Online Word Counter</h1>
+<p>Count words, characters, sentences and paragraphs instantly.</p>
+</section>
+
+<section class="tool-box">
+
+<div class="stats">
+<div class="stat-card"><h3 id="words">0</h3><p>Words</p></div>
+<div class="stat-card"><h3 id="characters">0</h3><p>Characters</p></div>
+<div class="stat-card"><h3 id="sentences">0</h3><p>Sentences</p></div>
+<div class="stat-card"><h3 id="paragraphs">0</h3><p>Paragraphs</p></div>
+</div>
+
+<label class="editor-label" for="textInput">Enter or paste your text below</label>
+<textarea id="textInput" placeholder="Start typing or paste your text here..." spellcheck="true"></textarea>
+
+<div class="buttons">
+<button class="copy-btn" id="copyBtn" type="button">Copy Text</button>
+<button class="clear-btn" id="clearBtn" type="button">Clear Text</button>
+</div>
+
+<div class="extra-stats">
+<div class="extra-card"><span>Characters Without Spaces</span><strong id="noSpaces">0</strong></div>
+<div class="extra-card"><span>Reading Time</span><strong id="readingTime">0 sec</strong></div>
+<div class="extra-card"><span>Speaking Time</span><strong id="speakingTime">0 sec</strong></div>
+<div class="extra-card"><span>Average Word Length</span><strong id="avgLength">0</strong></div>
+<div class="extra-card"><span>Lines</span><strong id="lines">0</strong></div>
+<div class="extra-card"><span>Longest Word</span><strong id="longestWord">0</strong></div>
+</div>
+
+</section>
+
+<section class="content-section">
+
+<h2>What Is an Online Word Counter?</h2>
+<p>An online word counter is a free tool that helps you count the number of words, characters, sentences and paragraphs in any text. It is useful for students, writers, bloggers, teachers and professionals.</p>
+
+<p>Simply type or paste your text into the text box above. The tool automatically calculates all statistics in real time without requiring registration or installation.</p>
+
+<h2>Features of Our Word Counter</h2>
+<ul>
+<li>Instant word counting while typing.</li>
+<li>Character count with and without spaces.</li>
+<li>Sentence and paragraph counting.</li>
+<li>Estimated reading and speaking time.</li>
+<li>Average word length calculation.</li>
+<li>Copy and clear text with one click.</li>
+<li>Works on mobile phones, tablets and computers.</li>
+<li>Your text is processed directly in your browser.</li>
+</ul>
+
+<h2>How to Use the Word Counter?</h2>
+<ul>
+<li>Open the Word Counter tool.</li>
+<li>Type or paste your content into the text box.</li>
+<li>View the word and character count instantly.</li>
+<li>Check sentence, paragraph and reading time statistics.</li>
+<li>Use the Copy Text button to copy your content.</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h3>1. Is this word counter free?</h3>
+<p>Yes, this online word counter is completely free to use. No account or subscription is required.</p>
+</div>
+
+<div class="faq-item">
+<h3>2. Does the tool count characters with spaces?</h3>
+<p>Yes, it displays both total characters and characters without spaces.</p>
+</div>
+
+<div class="faq-item">
+<h3>3. Can I use this tool on my mobile phone?</h3>
+<p>Yes, the tool is responsive and works on smartphones, tablets and desktop devices.</p>
+</div>
+
+<div class="faq-item">
+<h3>4. Is my text uploaded to a server?</h3>
+<p>No. The counting functionality runs directly in your browser. Your text is not uploaded by this tool.</p>
+</div>
+
+<div class="faq-item">
+<h3>5. How is reading time calculated?</h3>
+<p>Reading time is estimated using an average reading speed of 200 words per minute.</p>
+</div>
+
+</section>
+</main>
+
+<footer>
+<p>© 2026 ImgPDFConvertOnline. All Rights Reserved.</p>
+<p style="margin-top:10px">
+<a href="/">Home</a>
+<a href="/about-us.html">About Us</a>
+<a href="/privacy-policy.html">Privacy Policy</a>
+<a href="/terms.html">Terms</a>
+<a href="/contact.html">Contact</a>
+</p>
+</footer>
+
+<script>
+const textInput=document.getElementById("textInput");
+
+const el={
+words:document.getElementById("words"),
+characters:document.getElementById("characters"),
+sentences:document.getElementById("sentences"),
+paragraphs:document.getElementById("paragraphs"),
+noSpaces:document.getElementById("noSpaces"),
+readingTime:document.getElementById("readingTime"),
+speakingTime:document.getElementById("speakingTime"),
+avgLength:document.getElementById("avgLength"),
+lines:document.getElementById("lines"),
+longestWord:document.getElementById("longestWord")
+};
+
+function formatTime(seconds){
+if(seconds<60)return seconds+" sec";
+const minutes=Math.floor(seconds/60);
+const remaining=seconds%60;
+return minutes+" min"+(remaining?" "+remaining+" sec":"");
+}
+
+function updateCount(){
+const text=textInput.value;
+const trimmed=text.trim();
+
+const words=trimmed?trimmed.match(/\S+/gu)||[]:[];
+const wordCount=words.length;
+
+const characterCount=text.length;
+const noSpaces=text.replace(/\s/gu,"").length;
+
+const sentenceMatches=trimmed.match(/[.!?]+(?=\s|$)/gu);
+const sentenceCount=trimmed?
+(sentenceMatches?sentenceMatches.length:1):0;
+
+const paragraphCount=trimmed?
+trimmed.split(/\n\s*\n+/u).filter(p=>p.trim()).length:0;
+
+const readingSeconds=Math.ceil(wordCount/200*60);
+const speakingSeconds=Math.ceil(wordCount/130*60);
+
+const totalLength=words.reduce((total,word)=>total+word.length,0);
+const averageLength=wordCount?(totalLength/wordCount).toFixed(1):0;
+
+const longestWord=words.reduce(
+(longest,word)=>word.length>longest.length?word:longest,""
+);
+
+const lineCount=text?text.split(/\r\n|\r|\n/u).length:0;
+
+el.words.textContent=wordCount;
+el.characters.textContent=characterCount;
+el.sentences.textContent=sentenceCount;
+el.paragraphs.textContent=paragraphCount;
+el.noSpaces.textContent=noSpaces;
+el.readingTime.textContent=formatTime(readingSeconds);
+el.speakingTime.textContent=formatTime(speakingSeconds);
+el.avgLength.textContent=averageLength;
+el.lines.textContent=lineCount;
+el.longestWord.textContent=longestWord||"0";
+}
+
+textInput.addEventListener("input",updateCount);
+
+document.getElementById("clearBtn").addEventListener("click",function(){
+textInput.value="";
+updateCount();
+textInput.focus();
+});
+
+document.getElementById("copyBtn").addEventListener("click",async function(){
+const text=textInput.value;
+const button=this;
+
+if(!text){
+button.textContent="Nothing to Copy";
+setTimeout(()=>button.textContent="Copy Text",1500);
+return;
+}
+
+try{
+await navigator.clipboard.writeText(text);
+}catch(error){
+textInput.select();
+const copied=document.execCommand("copy");
+textInput.setSelectionRange(0,0);
+
+if(!copied){
+button.textContent="Copy Failed";
+setTimeout(()=>button.textContent="Copy Text",1500);
+return;
+}
+}
+
+button.textContent="Copied!";
+setTimeout(()=>button.textContent="Copy Text",1500);
+});
+
+updateCount();
+</script>
+
+</body>
+</html>
