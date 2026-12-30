@@ -1083,7 +1083,7 @@ header .brand b {
 
 
 
-<style>
+
 .about-section {
   padding: 70px 20px;
   background: #ffffff;
@@ -1226,5 +1226,132 @@ header .brand b {
     padding: 45px 16px;
   }
 }
-</style>
+
+
+
+
+
+
+.why-section {
+  padding: 65px 20px;
+  background: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+.why-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.why-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+.why-tag {
+  display: inline-block;
+  background: #eaf1ff;
+  color: #2563eb;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.why-heading h2 {
+  color: #172554;
+  font-size: 30px;
+  margin: 16px 0 12px;
+}
+
+.why-heading p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.why-card {
+  background: #ffffff;
+  padding: 27px 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  transition: 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  border-color: #bfdbfe;
+}
+
+.why-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+
+.blue-icon { background: #dbeafe; }
+.green-icon { background: #dcfce7; }
+.purple-icon { background: #ede9fe; }
+.orange-icon { background: #ffedd5; }
+.pink-icon { background: #fce7f3; }
+.teal-icon { background: #ccfbf1; }
+
+.why-card h3 {
+  color: #1e293b;
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.why-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media(max-width: 850px) {
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 480px) {
+  .why-section {
+    padding: 45px 14px;
+  }
+
+  .why-heading h2 {
+    font-size: 25px;
+  }
+
+  .why-grid {
+    gap: 13px;
+  }
+
+  .why-card {
+    padding: 19px 14px;
+  }
+
+  .why-card h3 {
+    font-size: 15px;
+  }
+
+  .why-card p {
+    font-size: 12px;
+  }
+}
 
