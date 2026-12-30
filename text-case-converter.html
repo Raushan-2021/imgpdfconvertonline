@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Text Case Converter Online - Uppercase & Lowercase</title>
+<meta name="description" content="Convert text to uppercase, lowercase, title case, sentence case and more with our free online text case converter. Fast and easy to use.">
+<meta name="keywords" content="text case converter, uppercase converter, lowercase converter, title case converter, sentence case converter, online text converter">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://imgpdfconvertonline.com/text-case-converter.html">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f5f7fb;
+    color:#202938;
+    line-height:1.6;
+}
+
+header{
+    background:#fff;
+    padding:18px 20px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.header-inner{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:23px;
+    font-weight:bold;
+    color:#2563eb;
+    text-decoration:none;
+}
+
+nav a{
+    color:#374151;
+    text-decoration:none;
+    margin-left:18px;
+    font-size:14px;
+}
+
+.container{
+    max-width:1000px;
+    margin:40px auto;
+    padding:0 18px;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:34px;
+    color:#172554;
+    margin-bottom:10px;
+}
+
+.hero p{
+    color:#64748b;
+}
+
+.tool-box{
+    background:#fff;
+    padding:28px;
+    border-radius:14px;
+    box-shadow:0 5px 25px rgba(0,0,0,.05);
+}
+
+.editor-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.editor-group label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+textarea{
+    width:100%;
+    min-height:260px;
+    resize:vertical;
+    padding:16px;
+    border:1px solid #d1d5db;
+    border-radius:9px;
+    outline:none;
+    font-size:15px;
+    font-family:Arial,sans-serif;
+    line-height:1.7;
+}
+
+textarea:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 0 3px rgba(37,99,235,.1);
+}
+
+.stats{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    margin-top:10px;
+    color:#64748b;
+    font-size:13px;
+    flex-wrap:wrap;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+    margin:24px 0;
+}
+
+button{
+    border:none;
+    padding:12px 10px;
+    border-radius:7px;
+    font-size:14px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.2s;
+}
+
+button:hover{
+    opacity:.85;
+    transform:translateY(-1px);
+}
+
+.case-btn{
+    background:#eff6ff;
+    color:#1d4ed8;
+    border:1px solid #bfdbfe;
+}
+
+.case-btn.active{
+    background:#2563eb;
+    color:white;
+}
+
+.copy-btn{
+    background:#16a34a;
+    color:white;
+}
+
+.clear-btn{
+    background:#fee2e2;
+    color:#dc2626;
+}
+
+.download-btn{
+    background:#0f766e;
+    color:white;
+}
+
+.action-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:20px;
+}
+
+.action-buttons button{
+    flex:1;
+}
+
+.status{
+    margin-top:12px;
+    color:#64748b;
+    font-size:13px;
+    min-height:20px;
+}
+
+.content-section{
+    background:#fff;
+    padding:28px;
+    border-radius:12px;
+    margin-top:25px;
+    box-shadow:0 4px 18px rgba(0,0,0,.03);
+}
+
+.content-section h2{
+    font-size:23px;
+    margin-bottom:12px;
+    color:#172554;
+}
+
+.content-section h3{
+    font-size:18px;
+    margin:20px 0 8px;
+}
+
+.content-section p,
+.content-section li{
+    color:#64748b;
+    margin-bottom:12px;
+}
+
+.content-section ul{
+    padding-left:22px;
+}
+
+.faq-item{
+    border-bottom:1px solid #e5e7eb;
+    padding:15px 0;
+}
+
+.faq-item:last-child{
+    border-bottom:none;
+}
+
+.faq-item h3{
+    margin:0 0 7px;
+}
+
+footer{
+    text-align:center;
+    padding:25px 15px;
+    color:#64748b;
+    margin-top:35px;
+    background:#fff;
+}
+
+footer a{
+    color:#2563eb;
+    text-decoration:none;
+    margin:0 8px;
+}
+
+@media(max-width:700px){
+
+    .hero h1{
+        font-size:27px;
+    }
+
+    .header-inner{
+        flex-direction:column;
+        gap:12px;
+    }
+
+    nav a{
+        margin:0 7px;
+    }
+
+    .editor-grid{
+        grid-template-columns:1fr;
+    }
+
+    .buttons{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .tool-box,.content-section{
+        padding:18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-inner">
+<a href="/" class="logo">ImgPDFConvertOnline</a>
+
+<nav>
+<a href="/">Home</a>
+<a href="/about-us.html">About</a>
+<a href="/contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<main class="container">
+
+<section class="hero">
+<h1>Free Online Text Case Converter</h1>
+<p>Convert your text into uppercase, lowercase, title case and more.</p>
+</section>
+
+<section class="tool-box">
+
+<div class="editor-grid">
+
+<div class="editor-group">
+<label for="inputText">Enter Your Text</label>
+
+<textarea
+id="inputText"
+placeholder="Type or paste your text here..."
+></textarea>
+
+<div class="stats">
+<span>Characters: <strong id="inputChars">0</strong></span>
+<span>Words: <strong id="inputWords">0</strong></span>
+</div>
+</div>
+
+<div class="editor-group">
+<label for="outputText">Converted Text</label>
+
+<textarea
+id="outputText"
+placeholder="Your converted text will appear here..."
+readonly
+></textarea>
+
+<div class="stats">
+<span>Characters: <strong id="outputChars">0</strong></span>
+<span>Words: <strong id="outputWords">0</strong></span>
+</div>
+</div>
+
+</div>
+
+<h3 style="margin-top:25px;margin-bottom:12px">
+Choose Text Conversion
+</h3>
+
+<div class="buttons">
+
+<button class="case-btn" data-case="upper">UPPERCASE</button>
+
+<button class="case-btn" data-case="lower">lowercase</button>
+
+<button class="case-btn" data-case="title">Title Case</button>
+
+<button class="case-btn" data-case="sentence">Sentence case</button>
+
+<button class="case-btn" data-case="capitalize">Capitalize Words</button>
+
+<button class="case-btn" data-case="alternating">aLtErNaTiNg cAsE</button>
+
+<button class="case-btn" data-case="inverse">InVeRsE CaSe</button>
+
+<button class="case-btn" data-case="spaces">Remove Extra Spaces</button>
+
+</div>
+
+<div class="action-buttons">
+
+<button class="copy-btn" id="copyBtn">
+Copy Converted Text
+</button>
+
+<button class="download-btn" id="downloadBtn">
+Download TXT
+</button>
+
+<button class="clear-btn" id="clearBtn">
+Clear All
+</button>
+
+</div>
+
+<p class="status" id="status" aria-live="polite"></p>
+
+</section>
+
+<section class="content-section">
+
+<h2>What Is a Text Case Converter?</h2>
+
+<p>
+A text case converter is an online tool that changes the capitalization
+of text according to different formatting styles. It helps users
+convert text into uppercase, lowercase, title case and sentence case
+without manually editing every word.
+</p>
+
+<p>
+Our free online text case converter is useful for students, writers,
+bloggers, content creators and professionals who want to format their
+text quickly and easily.
+</p>
+
+<h2>Features of Our Text Case Converter</h2>
+
+<ul>
+<li>Convert text into uppercase letters.</li>
+<li>Convert text into lowercase letters.</li>
+<li>Change text into title case.</li>
+<li>Convert paragraphs into sentence case.</li>
+<li>Capitalize the first letter of every word.</li>
+<li>Convert text into alternating case.</li>
+<li>Change uppercase letters to lowercase and vice versa.</li>
+<li>Remove unnecessary extra spaces.</li>
+<li>Copy converted text instantly.</li>
+<li>Download converted text as a TXT file.</li>
+</ul>
+
+<h2>How to Use the Text Case Converter?</h2>
+
+<ul>
+<li>Enter or paste your text into the input box.</li>
+<li>Choose the conversion format you want.</li>
+<li>Your converted text will appear automatically.</li>
+<li>Click Copy Converted Text to copy the result.</li>
+<li>Use Download TXT to save your converted text.</li>
+</ul>
+
+<h2>Different Text Conversion Types</h2>
+
+<h3>Uppercase</h3>
+<p>Converts every letter into capital letters. Example: HELLO WORLD.</p>
+
+<h3>Lowercase</h3>
+<p>Converts all letters into small letters. Example: hello world.</p>
+
+<h3>Title Case</h3>
+<p>Capitalizes the first letter of each word. Example: Hello World.</p>
+
+<h3>Sentence Case</h3>
+<p>Capitalizes the first letter of each sentence. Example: Hello world. Welcome here.</p>
+
+<h3>Alternating Case</h3>
+<p>Changes letters alternately between lowercase and uppercase.</p>
+
+<h3>Inverse Case</h3>
+<p>Changes lowercase letters into uppercase and uppercase letters into lowercase.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h3>1. Is this text case converter free?</h3>
+<p>Yes, our text case converter is completely free to use without registration.</p>
+</div>
+
+<div class="faq-item">
+<h3>2. Can I convert text to uppercase and lowercase?</h3>
+<p>Yes, you can easily convert any text into uppercase and lowercase with one click.</p>
+</div>
+
+<div class="faq-item">
+<h3>3. Can I convert an entire paragraph?</h3>
+<p>Yes, you can paste an entire paragraph or a large amount of text into the input box.</p>
+</div>
+
+<div class="faq-item">
+<h3>4. Can I download converted text?</h3>
+<p>Yes, you can download your converted text as a TXT file.</p>
+</div>
+
+<div class="faq-item">
+<h3>5. Is my text stored on your server?</h3>
+<p>No, text conversion is performed directly in your browser. Your text is not uploaded to our server by this tool.</p>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 ImgPDFConvertOnline. All Rights Reserved.</p>
+
+<p style="margin-top:10px">
+<a href="/">Home</a>
+<a href="/about-us.html">About Us</a>
+<a href="/privacy-policy.html">Privacy Policy</a>
+<a href="/terms.html">Terms</a>
+<a href="/contact.html">Contact</a>
+</p>
+</footer>
+
+<script>
+
+const inputText = document.getElementById("inputText");
+const outputText = document.getElementById("outputText");
+const status = document.getElementById("status");
+
+let currentCase = "upper";
+
+function countWords(text){
+    const trimmed = text.trim();
+    return trimmed ? trimmed.match(/\S+/gu).length : 0;
+}
+
+function updateStats(){
+
+    document.getElementById("inputChars").textContent =
+        inputText.value.length;
+
+    document.getElementById("inputWords").textContent =
+        countWords(inputText.value);
+
+    document.getElementById("outputChars").textContent =
+        outputText.value.length;
+
+    document.getElementById("outputWords").textContent =
+        countWords(outputText.value);
+}
+
+function titleCase(text){
+
+    return text.toLowerCase().replace(
+        /(^|[\s\-–—])(\p{L})/gu,
+        function(match,separator,letter){
+            return separator + letter.toUpperCase();
+        }
+    );
+}
+
+function sentenceCase(text){
+
+    let result = "";
+    let capitalizeNext = true;
+
+    for(const char of text){
+
+        if(capitalizeNext && /\p{L}/u.test(char)){
+            result += char.toUpperCase();
+            capitalizeNext = false;
+        }else{
+            result += capitalizeNext ? char : char.toLowerCase();
+        }
+
+        if(/[.!?]/u.test(char)){
+            capitalizeNext = true;
+        }
+    }
+
+    return result;
+}
+
+function capitalizeWords(text){
+
+    return text.toLowerCase().replace(
+        /(^|[\s])(\p{L})/gu,
+        function(match,separator,letter){
+            return separator + letter.toUpperCase();
+        }
+    );
+}
+
+function alternatingCase(text){
+
+    let index = 0;
+
+    return [...text].map(char=>{
+
+        if(/\p{L}/u.test(char)){
+            const result = index%2===0
+                ? char.toLowerCase()
+                : char.toUpperCase();
+
+            index++;
+            return result;
+        }
+
+        return char;
+
+    }).join("");
+}
+
+function inverseCase(text){
+
+    return [...text].map(char=>{
+
+        if(char===char.toUpperCase() &&
+           char!==char.toLowerCase()){
+            return char.toLowerCase();
+        }
+
+        if(char===char.toLowerCase() &&
+           char!==char.toUpperCase()){
+            return char.toUpperCase();
+        }
+
+        return char;
+
+    }).join("");
+}
+
+function convertText(type){
+
+    const text = inputText.value;
+
+    switch(type){
+
+        case "upper":
+            return text.toUpperCase();
+
+        case "lower":
+            return text.toLowerCase();
+
+        case "title":
+            return titleCase(text);
+
+        case "sentence":
+            return sentenceCase(text);
+
+        case "capitalize":
+            return capitalizeWords(text);
+
+        case "alternating":
+            return alternatingCase(text);
+
+        case "inverse":
+            return inverseCase(text);
+
+        case "spaces":
+            return text.replace(/[ \t]+/g," ")
+                       .replace(/^\s+|\s+$/gm,"");
+
+        default:
+            return text;
+    }
+}
+
+function applyCase(type){
+
+    currentCase = type;
+
+    outputText.value = convertText(type);
+
+    document.querySelectorAll(".case-btn").forEach(button=>{
+
+        button.classList.toggle(
+            "active",
+            button.dataset.case===type
+        );
+
+    });
+
+    updateStats();
+
+    status.textContent = "Text converted successfully!";
+}
+
+document.querySelectorAll(".case-btn").forEach(button=>{
+
+    button.addEventListener("click",function(){
+
+        applyCase(this.dataset.case);
+
+    });
+
+});
+
+inputText.addEventListener("input",function(){
+
+    outputText.value = convertText(currentCase);
+    updateStats();
+
+    status.textContent = "";
+
+});
+
+document.getElementById("copyBtn").addEventListener(
+"click",async function(){
+
+    const text = outputText.value;
+
+    if(!text){
+        status.textContent = "Please enter some text first.";
+        return;
+    }
+
+    try{
+
+        await navigator.clipboard.writeText(text);
+
+    }catch(error){
+
+        outputText.select();
+
+        const copied = document.execCommand("copy");
+
+        outputText.setSelectionRange(0,0);
+
+        if(!copied){
+            status.textContent = "Unable to copy text.";
+            return;
+        }
+
+    }
+
+    status.textContent = "Text copied successfully!";
+
+});
+
+document.getElementById("downloadBtn").addEventListener(
+"click",function(){
+
+    const text = outputText.value;
+
+    if(!text){
+        status.textContent = "Please enter some text first.";
+        return;
+    }
+
+    const blob = new Blob(
+        [text],
+        {type:"text/plain;charset=utf-8"}
+    );
+
+    const url = URL.createObjectURL(blob);
+
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = "converted-text.txt";
+
+    document.body.appendChild(link);
+
+    link.click();
+    link.remove();
+
+    URL.revokeObjectURL(url);
+
+    status.textContent = "Text downloaded successfully!";
+
+});
+
+document.getElementById("clearBtn").addEventListener(
+"click",function(){
+
+    inputText.value = "";
+    outputText.value = "";
+
+    currentCase = "upper";
+
+    document.querySelectorAll(".case-btn").forEach(button=>{
+        button.classList.remove("active");
+    });
+
+    updateStats();
+
+    status.textContent = "All text cleared.";
+
+});
+
+updateStats();
+
+</script>
+
+</body>
+</html>
