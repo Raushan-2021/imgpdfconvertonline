@@ -38,16 +38,79 @@
 </head>
 <body>
 
+
 <header class="navbar">
-  <a href="#" class="brand" onclick="showHome();return false;">
+  <a href="/" class="brand">
     ImgPDF Convert <span>Online</span><b>.</b>
   </a>
 
+  <!-- Desktop Navigation -->
+  <nav class="main-nav" aria-label="Main navigation">
+
+    <a href="/" class="nav-link">Home</a>
+
+    <div class="dropdown">
+      <button class="nav-link dropdown-toggle"
+        aria-expanded="false"
+        aria-haspopup="true">
+        Our Tools <span class="dropdown-arrow">▾</span>
+      </button>
+
+      <div class="dropdown-menu">
+        <a href="/image-compressor">Image Compressor</a>
+        <a href="/image-resizer">Image Resizer</a>
+        <a href="/pdf-merger">PDF Merger</a>
+        <a href="/pdf-splitter">PDF Splitter</a>
+        <a href="/qr-code-generator">QR Code Generator</a>
+        <a href="/word-counter">Word Counter</a>
+        <a href="/text-case-converter">Text Case Converter</a>
+        <a href="/age-calculator">Age Calculator</a>
+      </div>
+    </div>
+
+    <a href="/about-us" class="nav-link">About Us</a>
+    <a href="/contact-us" class="nav-link">Contact Us</a>
+
+  </nav>
+
   <div class="nav-actions">
     <span class="free-label">✦ Free online tools</span>
-    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+
+    <button class="theme-btn" id="themeBtn"
+      aria-label="Toggle theme">🌙</button>
+
+    <button class="mobile-menu-btn" id="mobileMenuBtn"
+      aria-label="Open navigation menu"
+      aria-expanded="false">
+      ☰
+    </button>
   </div>
 </header>
+
+<!-- Mobile Navigation -->
+<nav class="mobile-nav" id="mobileNav"
+  aria-label="Mobile navigation">
+
+  <a href="/">Home</a>
+
+  <details class="mobile-dropdown">
+    <summary>Our Tools</summary>
+    <div class="mobile-tools">
+      <a href="/image-compressor">Image Compressor</a>
+      <a href="/image-resizer">Image Resizer</a>
+      <a href="/pdf-merger">PDF Merger</a>
+      <a href="/pdf-splitter">PDF Splitter</a>
+      <a href="/qr-code-generator">QR Code Generator</a>
+      <a href="/word-counter">Word Counter</a>
+      <a href="/text-case-converter">Text Case Converter</a>
+      <a href="/age-calculator">Age Calculator</a>
+    </div>
+  </details>
+
+  <a href="/about-us">About Us</a>
+  <a href="/contact-us">Contact Us</a>
+
+</nav>
 
 <main>
   <section class="hero" id="hero">
@@ -68,6 +131,8 @@
         placeholder="Search for a tool...">
     </div>
   </section>
+</main>
+
 
   <section class="main-container" id="homeView">
     <div class="section-heading">
