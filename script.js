@@ -393,4 +393,40 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
+const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+const mobileNav = document.getElementById("mobileNav");
+
+if (mobileMenuBtn && mobileNav) {
+  mobileMenuBtn.addEventListener("click", () => {
+    const isOpen = mobileNav.classList.toggle("active");
+
+    mobileMenuBtn.setAttribute("aria-expanded", isOpen);
+    mobileMenuBtn.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+    mobileMenuBtn.textContent = isOpen ? "✕" : "☰";
+  });
+}
+
+// Desktop dropdown click support
+document.querySelectorAll(".dropdown-toggle").forEach(button => {
+  button.addEventListener("click", () => {
+    const dropdown = button.closest(".dropdown");
+    const isOpen = dropdown.classList.toggle("open");
+
+    button.setAttribute("aria-expanded", isOpen);
+  });
+});
+
+// Close mobile menu after navigation
+document.querySelectorAll(".mobile-nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    mobileNav.classList.remove("active");
+    mobileMenuBtn.setAttribute("aria-expanded", "false");
+    mobileMenuBtn.textContent = "☰";
+  });
+});
+
 
