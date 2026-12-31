@@ -1355,3 +1355,155 @@ header .brand b {
   }
 }
 
+
+
+
+
+/* Main Navigation */
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  z-index: 1000;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-link {
+  color: inherit;
+  text-decoration: none;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px 0;
+}
+
+.nav-link:hover,
+.dropdown-menu a:hover,
+.mobile-nav a:hover {
+  color: #6366f1;
+}
+
+/* Desktop Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.dropdown-arrow {
+  transition: transform .2s ease;
+}
+
+.dropdown:hover .dropdown-arrow,
+.dropdown:focus-within .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  padding: 8px;
+  background: var(--dropdown-bg, #ffffff);
+  color: var(--dropdown-text, #222222);
+  border: 1px solid rgba(128,128,128,.2);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+  z-index: 1100;
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu,
+.dropdown.open .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 7px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-menu a:hover {
+  background: rgba(99,102,241,.09);
+}
+
+/* Mobile Navigation */
+.mobile-menu-btn {
+  display: none;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.mobile-nav {
+  display: none;
+}
+
+.mobile-nav a,
+.mobile-dropdown summary {
+  display: block;
+  padding: 12px 15px;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.mobile-tools {
+  padding-left: 15px;
+}
+
+.mobile-tools a {
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+  .main-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .mobile-nav.active {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: 75vh;
+    overflow-y: auto;
+    padding: 10px;
+    background: var(--dropdown-bg, #ffffff);
+    color: var(--dropdown-text, #222222);
+    border: 1px solid rgba(128,128,128,.2);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+    z-index: 1200;
+  }
+}
+
